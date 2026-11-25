@@ -135,4 +135,8 @@ crashlytics-build.properties
 /UIElementsSchema/
 
 # Auto-generated cache in Assets folder
+<<<<<<< HEAD
 /[Aa]ssets/[Ss]ceneDependencyCache*
+=======
+/[Aa]ssets/[Ss]ceneDependencyCache*
+>>>>>>> 3280d4d5651adbb366429c834d8d318aaf7fc8f5
