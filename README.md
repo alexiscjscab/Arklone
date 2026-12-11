@@ -65,23 +65,43 @@ Assets/
     StartScreenMenu.cs  Construcción y navegación del menú
     MenuUiFactory.cs    Creación reutilizable de controles UI
     MenuButtonHover.cs  Efecto hover y selección de botones
-    GameManager.cs      Conteo de bloques y flujo de escenas
+    GameManager.cs      Puntuación, vidas, HUD y flujo de escenas
+    BreakableBlock.cs   Resistencia, categoría, daño y puntuación por bloque
     PlayerMovement.cs   Movimiento horizontal de la paleta
     BallMovement.cs     Lanzamiento de la pelota
-    BallColllision.cs   Colisiones de la pelota con bloques y zona de pérdida
+    BallColllision.cs   Rebotes dirigidos en la paleta, bloques y zona de pérdida
   Resources/
     arkalone-background.png  Fondo del menú y de Créditos
   Sprites/              Fondo, pelota, paleta y bloques
   Prefabs/               Bloques y objetos reutilizables del juego
 ```
 
+### Diseño de niveles y bloques
+
+Las formaciones están configuradas manualmente en las escenas existentes y agrupadas bajo el objeto `Blocks`. Cada instancia hereda su sprite y colisión de un prefab, y guarda su categoría, resistencia y puntuación en la escena.
+
+| Nivel | Formación | Bloques simples | Normales | Resistentes | Puntuación máxima |
+|---|---:|---:|---:|---:|---:|
+| `Level1` | 5 filas, simétrica con espacios en la base | 12 | 12 | 5 | 670 |
+| `Level2` | 6 filas, estructura central con alas y huecos | 8 | 19 | 9 | 1.230 |
+
+| Categoría | Prefabs | Impactos | Puntos por bloque destruido |
+|---|---|---:|---:|
+| Simple | `BlueBlock`, `GreenBlock`, `YellowBlock` | 1 | 10 |
+| Normal | `RedBlock`, `WhiteBlock` | 2 | 25 |
+| Resistente | `PurpleBlock` | 3 | 50 en `Level1`; 75 en `Level2` |
+
+El HUD muestra la puntuación y las **3 vidas** iniciales. Perder una pelota resta una vida y la devuelve a la paleta, lista para lanzarla de nuevo; conserva la posición de la paleta, los bloques restantes y la puntuación. Las vidas y la puntuación también se conservan al pasar de `Level1` a `Level2`. Al perder la última vida se inicia una partida nueva desde `Level1`.
+
 ### Flujo del juego
 
 - `PlayerMovement` lee el eje `Horizontal` para mover la paleta.
 - `BallMovement` espera la acción `Launch` para lanzar la pelota.
-- `BallColllision` destruye los objetos con el tag `Block` y notifica al `GameManager`; también reinicia la escena al entrar en la zona de pérdida.
-- `GameManager` cuenta los bloques al iniciar. Cuando ya no quedan, carga la escena siguiente.
-- Los prefabs de bloques ya usan `SpriteRenderer` con sprites de colores (`rectangle-blue`, `rectangle-red`, `rectangle-purple`, `rectangle-green`, `rectangle-yellow` y `rectangle-grey`). Se mantuvieron como están; no hacía falta reemplazarlos por imágenes nuevas.
+- `BallColllision` dirige el rebote según el punto de contacto con la paleta: el centro mantiene una desviación mínima y los bordes generan trayectorias más laterales.
+- `BallColllision` aplica un impacto a los bloques con el tag `Block`; al destruir uno, suma sus puntos y actualiza la condición de victoria. La zona `LossZone` resta una vida sin recargar la escena.
+- `BreakableBlock` mantiene los impactos restantes por bloque y cambia su color al recibir daño.
+- `GameManager` cuenta los bloques al iniciar. Cuando ya no quedan, carga la escena siguiente (`Level1` → `Level2` → `EndScreen`).
+- Se conservaron los sprites pixel art existentes y los prefabs de bloques. `YellowBlock` recibió un `BoxCollider2D`, que era el único que no tenía colisión.
 
 Los controles del juego usan los nombres de entrada `Horizontal` y `Launch`; revisa **Edit > Project Settings > Input Manager** si no responden como esperas.
 
@@ -103,4 +123,4 @@ Antes de compartirla, prueba en el Editor y en la plataforma de destino que los 
 
 ## Comprobación
 
-Los scripts C# se compilaron con `dotnet build Assembly-CSharp.csproj --no-restore`: **0 errores y 0 advertencias**. Conviene además abrir la escena y probar en el Editor las interacciones del menú y el flujo de niveles antes de generar una build final.
+La comprobación final de las escenas, colisiones, puntuación y progresión debe hacerse en Unity Play Mode. Abre `StartScreen` y prueba el recorrido completo hasta `EndScreen`, incluyendo la pérdida de vidas y el reinicio del nivel.

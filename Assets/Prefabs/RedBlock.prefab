@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 2523297294280173535}
   - component: {fileID: 4088710363464597708}
   - component: {fileID: 2642444839245474305}
+  - component: {fileID: 950000004}
   m_Layer: 0
   m_Name: RedBlock
   m_TagString: Block
@@ -138,3 +139,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 0.5}
   m_EdgeRadius: 0
+--- !u!114 &950000004
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5375976823156073040}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67d3e758af8846e094107b6ed0a8c219, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::BreakableBlock
+  category: 1
+  hitPoints: 2
+  scoreValue: 25

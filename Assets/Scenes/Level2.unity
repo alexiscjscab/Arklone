@@ -119,63 +119,6 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!1001 &414961034
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 5565918615500404888, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
-      propertyPath: m_Name
-      value: PurpleBlock
-      objectReference: {fileID: 0}
-    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
 --- !u!1 &656085438
 GameObject:
   m_ObjectHideFlags: 0
@@ -541,6 +484,1786 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f954850af2b7ca744bcf2f2c4c364dbe, type: 3}
+--- !u!1 &1000000000
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1000000001}
+  m_Layer: 0
+  m_Name: Blocks
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1000000001
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1000000000}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1000000003}
+  - {fileID: 1000000005}
+  - {fileID: 1000000007}
+  - {fileID: 1000000009}
+  - {fileID: 1000000011}
+  - {fileID: 1000000013}
+  - {fileID: 1000000015}
+  - {fileID: 1000000017}
+  - {fileID: 1000000019}
+  - {fileID: 1000000021}
+  - {fileID: 1000000023}
+  - {fileID: 1000000025}
+  - {fileID: 1000000027}
+  - {fileID: 1000000029}
+  - {fileID: 1000000031}
+  - {fileID: 1000000033}
+  - {fileID: 1000000035}
+  - {fileID: 1000000037}
+  - {fileID: 1000000039}
+  - {fileID: 1000000041}
+  - {fileID: 1000000043}
+  - {fileID: 1000000045}
+  - {fileID: 1000000047}
+  - {fileID: 1000000049}
+  - {fileID: 1000000051}
+  - {fileID: 1000000053}
+  - {fileID: 1000000055}
+  - {fileID: 1000000057}
+  - {fileID: 1000000059}
+  - {fileID: 1000000061}
+  - {fileID: 1000000063}
+  - {fileID: 1000000065}
+  - {fileID: 1000000067}
+  - {fileID: 1000000069}
+  - {fileID: 1000000071}
+  - {fileID: 1000000073}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1000000002
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 5565918615500404888, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row01_Resistant_01_PurpleBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: category
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: hitPoints
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: scoreValue
+      value: 75
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+--- !u!4 &1000000003 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+  m_PrefabInstance: {fileID: 1000000002}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000004
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 5565918615500404888, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row01_Resistant_02_PurpleBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: category
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: hitPoints
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: scoreValue
+      value: 75
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+--- !u!4 &1000000005 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+  m_PrefabInstance: {fileID: 1000000004}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000006
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 5565918615500404888, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row01_Resistant_03_PurpleBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: category
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: hitPoints
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: scoreValue
+      value: 75
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+--- !u!4 &1000000007 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+  m_PrefabInstance: {fileID: 1000000006}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000008
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 5565918615500404888, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row02_Resistant_04_PurpleBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -3.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: category
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: hitPoints
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: scoreValue
+      value: 75
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+--- !u!4 &1000000009 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+  m_PrefabInstance: {fileID: 1000000008}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000010
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 5375976823156073040, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row02_Normal_01_RedBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: category
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: hitPoints
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: scoreValue
+      value: 25
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+--- !u!4 &1000000011 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+  m_PrefabInstance: {fileID: 1000000010}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000012
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 7454572195695002711, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row02_Normal_02_WhiteBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: category
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: hitPoints
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: scoreValue
+      value: 25
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+--- !u!4 &1000000013 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+  m_PrefabInstance: {fileID: 1000000012}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000014
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 5375976823156073040, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row02_Normal_03_RedBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: category
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: hitPoints
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: scoreValue
+      value: 25
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+--- !u!4 &1000000015 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+  m_PrefabInstance: {fileID: 1000000014}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000016
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 7454572195695002711, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row02_Normal_04_WhiteBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: category
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: hitPoints
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: scoreValue
+      value: 25
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+--- !u!4 &1000000017 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+  m_PrefabInstance: {fileID: 1000000016}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000018
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 5375976823156073040, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row02_Normal_05_RedBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: category
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: hitPoints
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: scoreValue
+      value: 25
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+--- !u!4 &1000000019 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+  m_PrefabInstance: {fileID: 1000000018}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000020
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 5565918615500404888, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row02_Resistant_05_PurpleBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 3.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: category
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: hitPoints
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: scoreValue
+      value: 75
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+--- !u!4 &1000000021 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+  m_PrefabInstance: {fileID: 1000000020}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000022
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 5565918615500404888, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row03_Resistant_06_PurpleBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -4.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: category
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: hitPoints
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: scoreValue
+      value: 75
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+--- !u!4 &1000000023 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+  m_PrefabInstance: {fileID: 1000000022}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000024
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 7454572195695002711, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row03_Normal_06_WhiteBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -3.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: category
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: hitPoints
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: scoreValue
+      value: 25
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+--- !u!4 &1000000025 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+  m_PrefabInstance: {fileID: 1000000024}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000026
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 5375976823156073040, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row03_Normal_07_RedBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: category
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: hitPoints
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: scoreValue
+      value: 25
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+--- !u!4 &1000000027 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+  m_PrefabInstance: {fileID: 1000000026}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000028
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 7454572195695002711, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row03_Normal_08_WhiteBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: category
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: hitPoints
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: scoreValue
+      value: 25
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+--- !u!4 &1000000029 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+  m_PrefabInstance: {fileID: 1000000028}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000030
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 7454572195695002711, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row03_Normal_09_WhiteBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: category
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: hitPoints
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: scoreValue
+      value: 25
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+--- !u!4 &1000000031 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+  m_PrefabInstance: {fileID: 1000000030}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000032
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 5375976823156073040, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row03_Normal_10_RedBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: category
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: hitPoints
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: scoreValue
+      value: 25
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+--- !u!4 &1000000033 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+  m_PrefabInstance: {fileID: 1000000032}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000034
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 7454572195695002711, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row03_Normal_11_WhiteBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 3.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: category
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: hitPoints
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: scoreValue
+      value: 25
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+--- !u!4 &1000000035 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+  m_PrefabInstance: {fileID: 1000000034}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000036
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 5565918615500404888, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row03_Resistant_07_PurpleBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 4.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: category
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: hitPoints
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: scoreValue
+      value: 75
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+--- !u!4 &1000000037 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+  m_PrefabInstance: {fileID: 1000000036}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000038
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 5565918615500404888, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row04_Resistant_08_PurpleBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -3.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: category
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: hitPoints
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: scoreValue
+      value: 75
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+--- !u!4 &1000000039 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+  m_PrefabInstance: {fileID: 1000000038}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000040
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 5375976823156073040, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row04_Normal_12_RedBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: category
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: hitPoints
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: scoreValue
+      value: 25
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+--- !u!4 &1000000041 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+  m_PrefabInstance: {fileID: 1000000040}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000042
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 7454572195695002711, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row04_Normal_13_WhiteBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: category
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: hitPoints
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: scoreValue
+      value: 25
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+--- !u!4 &1000000043 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+  m_PrefabInstance: {fileID: 1000000042}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000044
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 5375976823156073040, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row04_Normal_14_RedBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: category
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: hitPoints
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: scoreValue
+      value: 25
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+--- !u!4 &1000000045 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+  m_PrefabInstance: {fileID: 1000000044}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000046
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 7454572195695002711, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row04_Normal_15_WhiteBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: category
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: hitPoints
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: scoreValue
+      value: 25
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+--- !u!4 &1000000047 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+  m_PrefabInstance: {fileID: 1000000046}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000048
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 5375976823156073040, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row04_Normal_16_RedBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: category
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: hitPoints
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: scoreValue
+      value: 25
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+--- !u!4 &1000000049 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+  m_PrefabInstance: {fileID: 1000000048}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000050
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 5565918615500404888, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row04_Resistant_09_PurpleBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 3.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: category
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: hitPoints
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000003, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+      propertyPath: scoreValue
+      value: 75
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+--- !u!4 &1000000051 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8915093441846942841, guid: 27d130934198b0744a25ae0dd592f4cf, type: 3}
+  m_PrefabInstance: {fileID: 1000000050}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000052
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 7454572195695002711, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row05_Normal_17_WhiteBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -3.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: category
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: hitPoints
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: scoreValue
+      value: 25
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+--- !u!4 &1000000053 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+  m_PrefabInstance: {fileID: 1000000052}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000054
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 6566764394415756804, guid: e32c1c5a1e775d84f8e5eafc4a02b4c8, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row05_Simple_01_BlueBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 1460143516967057760, guid: e32c1c5a1e775d84f8e5eafc4a02b4c8, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1460143516967057760, guid: e32c1c5a1e775d84f8e5eafc4a02b4c8, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1460143516967057760, guid: e32c1c5a1e775d84f8e5eafc4a02b4c8, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000001, guid: e32c1c5a1e775d84f8e5eafc4a02b4c8, type: 3}
+      propertyPath: category
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000001, guid: e32c1c5a1e775d84f8e5eafc4a02b4c8, type: 3}
+      propertyPath: hitPoints
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000001, guid: e32c1c5a1e775d84f8e5eafc4a02b4c8, type: 3}
+      propertyPath: scoreValue
+      value: 10
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e32c1c5a1e775d84f8e5eafc4a02b4c8, type: 3}
+--- !u!4 &1000000055 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1460143516967057760, guid: e32c1c5a1e775d84f8e5eafc4a02b4c8, type: 3}
+  m_PrefabInstance: {fileID: 1000000054}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000056
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 883550728784181599, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row05_Simple_02_GreenBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 7657345048938847514, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 7657345048938847514, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7657345048938847514, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000002, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: category
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000002, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: hitPoints
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000002, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: scoreValue
+      value: 10
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+--- !u!4 &1000000057 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7657345048938847514, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+  m_PrefabInstance: {fileID: 1000000056}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000058
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 5375976823156073040, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row05_Normal_18_RedBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: category
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: hitPoints
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000004, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+      propertyPath: scoreValue
+      value: 25
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+--- !u!4 &1000000059 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2523297294280173535, guid: f17dd9a33c49ecf48a45db2d4fdf126f, type: 3}
+  m_PrefabInstance: {fileID: 1000000058}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000060
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 883550728784181599, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row05_Simple_03_GreenBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 7657345048938847514, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 7657345048938847514, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7657345048938847514, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000002, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: category
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000002, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: hitPoints
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000002, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: scoreValue
+      value: 10
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+--- !u!4 &1000000061 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7657345048938847514, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+  m_PrefabInstance: {fileID: 1000000060}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000062
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 6566764394415756804, guid: e32c1c5a1e775d84f8e5eafc4a02b4c8, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row05_Simple_04_BlueBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 1460143516967057760, guid: e32c1c5a1e775d84f8e5eafc4a02b4c8, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1460143516967057760, guid: e32c1c5a1e775d84f8e5eafc4a02b4c8, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1460143516967057760, guid: e32c1c5a1e775d84f8e5eafc4a02b4c8, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000001, guid: e32c1c5a1e775d84f8e5eafc4a02b4c8, type: 3}
+      propertyPath: category
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000001, guid: e32c1c5a1e775d84f8e5eafc4a02b4c8, type: 3}
+      propertyPath: hitPoints
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000001, guid: e32c1c5a1e775d84f8e5eafc4a02b4c8, type: 3}
+      propertyPath: scoreValue
+      value: 10
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: e32c1c5a1e775d84f8e5eafc4a02b4c8, type: 3}
+--- !u!4 &1000000063 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1460143516967057760, guid: e32c1c5a1e775d84f8e5eafc4a02b4c8, type: 3}
+  m_PrefabInstance: {fileID: 1000000062}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000064
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 7454572195695002711, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row05_Normal_19_WhiteBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 3.15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: category
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: hitPoints
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000005, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+      propertyPath: scoreValue
+      value: 25
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+--- !u!4 &1000000065 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3226658800313080955, guid: fe50136eaed22754cb6d26a0bde5c480, type: 3}
+  m_PrefabInstance: {fileID: 1000000064}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000066
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 8077277159262975953, guid: c21bf9aa55f9ffb4a862aef82a3438ef, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row06_Simple_05_YellowBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 8362137932671282323, guid: c21bf9aa55f9ffb4a862aef82a3438ef, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -2.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8362137932671282323, guid: c21bf9aa55f9ffb4a862aef82a3438ef, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 8362137932671282323, guid: c21bf9aa55f9ffb4a862aef82a3438ef, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000006, guid: c21bf9aa55f9ffb4a862aef82a3438ef, type: 3}
+      propertyPath: category
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000006, guid: c21bf9aa55f9ffb4a862aef82a3438ef, type: 3}
+      propertyPath: hitPoints
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000006, guid: c21bf9aa55f9ffb4a862aef82a3438ef, type: 3}
+      propertyPath: scoreValue
+      value: 10
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: c21bf9aa55f9ffb4a862aef82a3438ef, type: 3}
+--- !u!4 &1000000067 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8362137932671282323, guid: c21bf9aa55f9ffb4a862aef82a3438ef, type: 3}
+  m_PrefabInstance: {fileID: 1000000066}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000068
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 883550728784181599, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row06_Simple_06_GreenBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 7657345048938847514, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 7657345048938847514, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 7657345048938847514, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000002, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: category
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000002, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: hitPoints
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000002, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: scoreValue
+      value: 10
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+--- !u!4 &1000000069 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7657345048938847514, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+  m_PrefabInstance: {fileID: 1000000068}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000070
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 883550728784181599, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row06_Simple_07_GreenBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 7657345048938847514, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 7657345048938847514, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 7657345048938847514, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000002, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: category
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000002, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: hitPoints
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000002, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+      propertyPath: scoreValue
+      value: 10
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+--- !u!4 &1000000071 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7657345048938847514, guid: dcec3e18e3996eb4da1dc978098dc7ce, type: 3}
+  m_PrefabInstance: {fileID: 1000000070}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1000000072
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000000001}
+    m_Modifications:
+    - target: {fileID: 8077277159262975953, guid: c21bf9aa55f9ffb4a862aef82a3438ef, type: 3}
+      propertyPath: m_Name
+      value: Level2_Row06_Simple_08_YellowBlock
+      objectReference: {fileID: 0}
+    - target: {fileID: 8362137932671282323, guid: c21bf9aa55f9ffb4a862aef82a3438ef, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8362137932671282323, guid: c21bf9aa55f9ffb4a862aef82a3438ef, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.75
+      objectReference: {fileID: 0}
+    - target: {fileID: 8362137932671282323, guid: c21bf9aa55f9ffb4a862aef82a3438ef, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000006, guid: c21bf9aa55f9ffb4a862aef82a3438ef, type: 3}
+      propertyPath: category
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000006, guid: c21bf9aa55f9ffb4a862aef82a3438ef, type: 3}
+      propertyPath: hitPoints
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 950000006, guid: c21bf9aa55f9ffb4a862aef82a3438ef, type: 3}
+      propertyPath: scoreValue
+      value: 10
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: c21bf9aa55f9ffb4a862aef82a3438ef, type: 3}
+--- !u!4 &1000000073 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8362137932671282323, guid: c21bf9aa55f9ffb4a862aef82a3438ef, type: 3}
+  m_PrefabInstance: {fileID: 1000000072}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1100000000
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 7288460451272867246, guid: de779a614914f8a4d98ca37cc4d1703d, type: 3}
+      propertyPath: m_Name
+      value: LoseTrigger
+      objectReference: {fileID: 0}
+    - target: {fileID: 7915788439202779114, guid: de779a614914f8a4d98ca37cc4d1703d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7915788439202779114, guid: de779a614914f8a4d98ca37cc4d1703d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7915788439202779114, guid: de779a614914f8a4d98ca37cc4d1703d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7915788439202779114, guid: de779a614914f8a4d98ca37cc4d1703d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7915788439202779114, guid: de779a614914f8a4d98ca37cc4d1703d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7915788439202779114, guid: de779a614914f8a4d98ca37cc4d1703d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7915788439202779114, guid: de779a614914f8a4d98ca37cc4d1703d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7915788439202779114, guid: de779a614914f8a4d98ca37cc4d1703d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7915788439202779114, guid: de779a614914f8a4d98ca37cc4d1703d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7915788439202779114, guid: de779a614914f8a4d98ca37cc4d1703d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: de779a614914f8a4d98ca37cc4d1703d, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -548,6 +2271,7 @@ SceneRoots:
   - {fileID: 656085441}
   - {fileID: 701120801}
   - {fileID: 2131704255}
-  - {fileID: 414961034}
   - {fileID: 1852561122}
   - {fileID: 1778001592}
+  - {fileID: 1000000001}
+  - {fileID: 1100000000}

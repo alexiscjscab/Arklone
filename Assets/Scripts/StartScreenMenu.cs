@@ -145,7 +145,11 @@ public class StartScreenMenu : MonoBehaviour
             new Vector2(560f, 32f), new Color(0.65f, 0.78f, 0.96f, 1f));
 
         playButton = CreateButton(mainPanel.transform, "JUGAR", new Vector2(0f, 14f),
-            () => SceneManager.LoadScene("Level1"), true);
+            () =>
+            {
+                GameManager.BeginNewRun();
+                SceneManager.LoadScene("Level1");
+            }, true);
         CreateButton(mainPanel.transform, "CRÉDITOS", new Vector2(0f, -80f),
             () => SceneManager.LoadScene("EndScreen"));
         CreateButton(mainPanel.transform, "PORTAFOLIO", new Vector2(0f, -174f), OpenPortfolio);
