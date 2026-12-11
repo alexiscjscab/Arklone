@@ -111,15 +111,43 @@ El enlace se puede abrir desde el menú principal o desde Créditos:
 
 [alexisbeasdev.vercel.app](https://alexisbeasdev.vercel.app/)
 
-## Preparar una build
+## Crear la versión portable para Windows
 
-1. Abre **File > Build Profiles** en Unity 6.
-2. Selecciona la plataforma de destino y confirma que las cuatro escenas de **Build Settings** estén habilitadas y en el orden indicado arriba.
-3. Usa `StartScreen` como primera escena para que la build arranque en el menú.
-4. Pulsa **Build** y elige una carpeta de salida fuera de `Assets`.
-5. Prueba la build generada: el enlace del portafolio abre el navegador predeterminado del dispositivo.
+Cada vez que cambies scripts, escenas o ajustes del juego, vuelve a generar la build para incluir esos cambios; hacer commit o push no actualiza automáticamente la copia portable. Esto no crea un instalador: produce una carpeta portable que se puede ejecutar sin abrir Unity. Las cuatro escenas deben estar habilitadas en **File > Build Profiles** y en el orden indicado en la sección de Build Settings.
 
-Antes de compartirla, prueba en el Editor y en la plataforma de destino que los botones respondan, que el portafolio abra correctamente y que completar cada nivel lleve a la escena esperada.
+1. Guarda los cambios y cierra Unity Editor para evitar que la compilación por terminal choque con una instancia abierta del mismo proyecto.
+2. Abre PowerShell desde cualquier carpeta y ejecuta:
+
+```powershell
+$unity = "C:\Program Files\Unity\Hub\Editor\6000.3.22f1\Editor\Unity.exe"
+$project = "C:\Users\Usuario\Documents\Cursos-Proyectos\unity\Arkanoid"
+$out = Join-Path $env:USERPROFILE "Desktop\ARKLONE"
+$exe = Join-Path $out "ARKLONE.exe"
+$log = Join-Path $out "build.log"
+
+New-Item -ItemType Directory -Force -Path $out | Out-Null
+& $unity -batchmode -quit -nographics -projectPath $project `
+  -buildTarget Win64 -buildWindows64Player $exe -logFile $log
+
+if ($LASTEXITCODE -ne 0) {
+    Get-Content -LiteralPath $log -Tail 60
+    throw "La build de Unity falló."
+}
+```
+
+Si instalaste Unity en otra ruta o moviste el proyecto, actualiza `$unity` o `$project`. La primera compilación puede tardar varios minutos mientras Unity importa recursos y shaders; no vuelvas a ejecutar el comando mientras ese proceso siga activo.
+
+3. Comprueba el resultado:
+
+```powershell
+Select-String -LiteralPath $log -Pattern "Build Successful|Build Finished, Result: Success"
+Test-Path -LiteralPath $exe
+Test-Path -LiteralPath (Join-Path $out "ARKLONE_Data")
+```
+
+La carpeta `Desktop\ARKLONE` debe conservar juntos `ARKLONE.exe`, `ARKLONE_Data`, `UnityPlayer.dll`, `MonoBleedingEdge` y los demás archivos generados. No muevas ni compartas únicamente el `.exe`.
+
+El acceso directo `ARKLONE.lnk` del escritorio apunta a esa ruta fija y seguirá funcionando al reconstruir en la misma carpeta. Si mueves la carpeta portable, crea de nuevo el acceso directo apuntando al nuevo `.exe`. Antes de compartir la build, prueba el recorrido desde el menú hasta Créditos, el rebote de la pelota y la pérdida de vidas en Windows.
 
 ## Comprobación
 
