@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 1460143516967057760}
   - component: {fileID: 3798252490857893792}
   - component: {fileID: 4312588997383907578}
+  - component: {fileID: 950000001}
   m_Layer: 0
   m_Name: BlueBlock
   m_TagString: Block
@@ -138,3 +139,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 0.5}
   m_EdgeRadius: 0
+--- !u!114 &950000001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6566764394415756804}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67d3e758af8846e094107b6ed0a8c219, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::BreakableBlock
+  category: 0
+  hitPoints: 1
+  scoreValue: 10

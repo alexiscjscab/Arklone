@@ -1,34 +1,50 @@
 using UnityEngine;
 
-public class NewMonoBehaviourScript : MonoBehaviour
+[RequireComponent(typeof(Rigidbody2D))]
+public class BallMovement : MonoBehaviour
 {
-    Rigidbody2D rb;
-    bool isBallLaunched = false;
+    private Rigidbody2D rb;
+    private Transform launchParent;
+    private Vector3 launchLocalPosition;
+    private bool isBallLaunched;
 
-    void Start()
+    private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
-    }
+        launchParent = transform.parent;
+        launchLocalPosition = transform.localPosition;
 
-    
-    void Update()
-    {
-        Launch();
-    }
-
-    void Launch()
-    {
-        if (Input.GetButtonDown("Launch") && !isBallLaunched)
+        if (launchParent == null)
         {
-            Move();
+            Debug.LogError("BallMovement requires the ball to start parented to the player.", this);
+            enabled = false;
         }
     }
 
-    private void Move()
+    private void Update()
+    {
+        if (Input.GetButtonDown("Launch") && !isBallLaunched)
+        {
+            Launch();
+        }
+    }
+
+    private void Launch()
     {
         isBallLaunched = true;
+        transform.SetParent(null);
+        rb.linearVelocity = Vector2.zero;
         rb.AddForce(new Vector2(0f, 10f), ForceMode2D.Impulse);
-        transform.parent = null;
+    }
+
+    public void ResetForNextLife()
+    {
+        isBallLaunched = false;
+        rb.linearVelocity = Vector2.zero;
+        rb.angularVelocity = 0f;
+        transform.SetParent(launchParent, false);
+        transform.localPosition = launchLocalPosition;
+        rb.WakeUp();
     }
 }
 
